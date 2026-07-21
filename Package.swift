@@ -12,6 +12,10 @@ let package = Package(
             name: "IndexTTS2Demo",
             dependencies: [
                 .product(name: "IndexTTS2TTS", package: "speech-swift"),
+                .product(name: "KokoroTTS", package: "speech-swift"),
+                .product(name: "F5TTS", package: "speech-swift"),
+                .product(name: "CosyVoiceTTS", package: "speech-swift"),
+                .product(name: "FishAudioTTS", package: "speech-swift"),
                 .product(name: "AudioCommon", package: "speech-swift"),
             ],
             path: "Sources/IndexTTS2Demo"
